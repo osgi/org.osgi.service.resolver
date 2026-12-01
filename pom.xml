@@ -56,7 +56,18 @@
 
 	<properties>
 		<osgi.scm.repository>osgi/org.osgi.service.resolver</osgi.scm.repository>
+		<alloy.version>6.2.0</alloy.version>
 	</properties>
+
+	<profiles>
+		<!-- Formal Alloy model of the specification, opt-in via -Palloy -->
+		<profile>
+			<id>alloy</id>
+			<modules>
+				<module>alloy</module>
+			</modules>
+		</profile>
+	</profiles>
 
 	<modules>
 		<module>api</module>
